@@ -51,7 +51,7 @@ var PROJECTS = [
             { file: 'assets/projects/sejarahwira/badge_puzzle.png', name: 'Finish all the scenes in the narrative' },
             { file: 'assets/projects/sejarahwira/assessment.png', name: 'Do you really know the story?' },
             { file: 'assets/projects/sejarahwira/wira_training_grounds.png', name: 'Wira Training Grounds' },
-            { file: 'assets/projects/sejarahwira/the_great_siege.png', name: 'Kepungan Agung' },
+            { file: 'assets/projects/sejarahwira/the_great_siege.png', name: 'The Great Siege' },
             { file: 'assets/projects/sejarahwira/collection_rewards.png', name: 'Collect all the badge and artifacts!' },
             { file: 'assets/projects/sejarahwira/moral_lesson.png', name: 'And dont forget what you learned' }
         ]
