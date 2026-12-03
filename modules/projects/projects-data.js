@@ -63,7 +63,7 @@ var PROJECTS = [
         type: 'WEBSITE',
         preview: 'assets/me.png',
         tags: ['HTML', 'CSS', 'JavaScript'],
-        link: '', /*put the GitHub repo link here if you want a Visit button*/
+        link: 'https://github.com/lcdyann/diyananadra', 
         description: 'The world you are standing in right now! An RPG-style portfolio with a title screen, a light and dark mode that remembers your choice, my projects as stages to explore and a Bug Snake game to play. Built with plain HTML, CSS and JavaScript.',
         screenshots: [
             { file: 'assets/projects/portfolio/1.png', name: 'Title screen' },
